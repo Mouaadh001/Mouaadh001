@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Mouaadh-Ali 👋
 
-<!--
-**Mouaadh001/Mouaadh001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**CS Student @ ESI-SBA | Cloud & Cloud Security | AWS SAA-C03**
 
-Here are some ideas to get you started:
+I design and build secure, highly available cloud architectures on AWS.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Project
+### [RoadSync — National Logistics & Fleet Intelligence Platform](https://github.com/Mouaadh001/roadsync-cloud-architecture)
+- Multi-account, multi-AZ, 4-tier AWS architecture
+- Real-time ingestion: IoT Core → Kinesis → Lambda → DynamoDB/S3
+- Decoupled async pipeline: SQS + DLQ + Step Functions
+- Security: Organizations + SCPs, GuardDuty, Macie, Inspector, WAF
+- 45+ AWS services, designed for data residency and disaster recovery
+
+## 🛠️ Tech & Tools
+- **Cloud:** AWS (VPC, EC2, S3, RDS/Aurora, DynamoDB, Kinesis, Lambda, ECS/Fargate, Glue, Athena, CloudFront, Route 53)
+- **Security:** IAM, SCPs, KMS, WAF, GuardDuty, Macie, Inspector, Config, CloudTrail
+- **IaC (learning):** Terraform
+- **Languages:** Python, SQL, JavaScript
+
+## 📫 Connect
+- LinkedIn: [Ali Boukermouche](https://www.linkedin.com/in/ali-boukermouche-85867030a/) 
+- GitHub: [Mouaadh001](https://github.com/Mouaadh001)
