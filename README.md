@@ -1,6 +1,6 @@
-# Hi, I'm Mouaadh-Ali 👋
+# Hi, I'm Ali Boukermouche 👋
 
-**CS Student @ ESI-SBA | Cloud & Cloud Security | AWS SAA-C03**
+**CS Student @ ESI-SBA | Cloud & Cloud Security **
 
 I design and build secure, highly available cloud architectures on AWS.
 
